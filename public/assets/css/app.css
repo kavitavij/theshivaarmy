@@ -1,0 +1,120 @@
+ body {
+     min-height: 100vh;
+     display: flex;
+     flex-direction: column;
+     background-color: rgb(243, 224, 198);
+ }
+
+ /* .main-wrapper {
+     display: flex;
+     flex: 1;
+ } */
+
+ .sidebar {
+     width: 220px;
+     background-color: rgb(144, 145, 146);
+     color: rgb(65, 10, 60);
+     min-height: calc(100vh - 56px);
+     position: fixed;
+     top: 56px;
+     left: 0;
+     padding-top: 20px;
+ }
+
+ .sidebar a {
+     color: rgb(223, 219, 223);
+     text-decoration: none;
+     display: block;
+     padding: 12px 20px;
+     font-weight: 500;
+ }
+
+ .sidebar a:hover {
+     background-color: rgba(228, 156, 63, 0.4);
+ }
+
+ .sidebar a:hover {
+     color: #da8414;
+ }
+
+ h5.px-3 {
+     color: white;
+     padding-top: 26px;
+ }
+
+
+
+ .navbar-nav .nav-link {
+     font-weight: 500;
+ }
+
+ nav.navbar.navbar-expand-lg.navbar-light.fixed-top {
+     background-color: rgb(189, 189, 189);
+ }
+
+ .navbar-nav a:hover {
+     background-color: rgba(228, 156, 63, 0.4);
+ }
+
+ .highlight {
+     background-color: yellow;
+     font-weight: bold;
+ }
+
+ a.card_link {
+     color: white;
+ }
+
+ .navtop {
+     /* width: 81%;
+     margin-left: 250px; */
+     margin-right: auto;
+ }
+
+ @media only screen and (max-width: 767px) {
+     .navtop {
+         width: 100% !important;
+         margin-left: 0 !important;
+         margin-right: 0 !important;
+     }
+
+     .navbarcss {
+         width: 30%;
+         height: 600px;
+     }
+
+     .togglercss {
+         position: absolute;
+         top: 120px;
+     }
+
+     .navtop {
+         width: 100%;
+         margin-left: 0;
+         margin-right: 0;
+     }
+
+     .content {
+         margin-top: 100px;
+     }
+ }
+
+ .navbarcss {
+     height: 575px;
+
+ }
+
+ .navbar {
+     background: #6c757d;
+
+ }
+
+ span#menu-toggle {
+     margin-right: 17rem;
+     padding-bottom: 42px;
+     position: absolute;
+     top: 77px;
+     left: 12px;
+     font-size: 22px;
+     font-weight: 800;
+ }
